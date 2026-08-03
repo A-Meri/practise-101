@@ -1,0 +1,59 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border: 0.0625rem solid rgb(214, 144, 155);
+  border-radius: 1.5rem;
+  padding: 1rem;
+  margin-inline: 1rem;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+
+  text-align: left;
+
+  &__name {
+    font-weight: 500;
+  }
+
+  &__address {
+    font-style: normal;
+
+    &-location {
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    &-details {
+      display: flex;
+      flex-direction: column;
+      margin: 0.5rem 0 0;
+      padding-left: 1.2rem;
+    }
+  }
+
+  &__company {
+    font-size: 1rem;
+    font-weight: 600;
+
+    & > span {
+      font-weight: bold;
+      color: rgb(164, 206, 37);
+    }
+  }
+
+  &__contacts {
+    font-size: 1rem;
+    font-weight: 600;
+
+    & a {
+      font-size: 1rem;
+      font-weight: 400;
+      color: rgb(36, 205, 205);
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: rgb(175, 50, 115);
+    }
+  }
+}

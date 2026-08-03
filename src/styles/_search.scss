@@ -1,0 +1,86 @@
+.equipment__container {
+    margin-top: 1rem;
+}
+
+.search {
+  &__container {
+    display: flex;
+    align-items:center;
+    gap:1rem;
+    width: 100%;
+    border: 1px solid rgb(245, 147, 164);
+    padding: 0.5rem;
+
+
+    label {
+      font-size: 1rem;
+      font-weight: 300;
+    }
+
+    input {
+
+      &:focus-visible {
+        outline: 3px solid #ffed4f;
+        outline-offset: 2px;
+      }
+    }
+  }
+}
+
+
+.form-section {
+  &__container {
+    margin-inline: 1rem;
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      width: 100%;
+      padding: 1rem;
+      max-width: 28rem;
+      margin-block: 2rem;
+      border-radius: 1.5rem;
+      border: 1px solid pink;
+    }
+
+    label {
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    input {
+      padding: 0.75rem;
+      border-radius: 0.5rem;
+      border: 1px solid #ccc;
+
+
+      &:focus-visible {
+        outline: 3px solid #ffed4f;
+        outline-offset: 2px;
+      }
+    }
+
+    button {
+      border-radius: 1.5rem;
+      border: 0.5px solid rgb(178, 37, 18);
+      background-color: rgb(118, 94, 185);
+      color: rgb(5, 8, 6);
+      padding: 0.35rem 0.5rem;
+      width: 100%;
+      max-width: 6rem;
+      cursor: pointer;
+      align-self: flex-end;
+
+      &:focus-visible {
+        outline: 3px solid #4f9cff;
+        outline-offset: 2px;
+      }
+
+      &:hover {
+        background-color: #0e4665;
+        color: rgb(184, 60, 22);
+      }
+    }
+  }
+}
